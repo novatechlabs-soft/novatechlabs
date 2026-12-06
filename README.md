@@ -5,12 +5,7 @@ Panel central y catálogo de aplicaciones, software de escritorio, utilidades m�
 📧 **Correo Oficial:** `novatechlabs0001@gmail.com`  
 🌐 **Portal de Clientes (Público):** `index.html`  
 ---
-
-## 👥 Arquitectura Separada: Clientes vs. Creador
-
-Para mantener la seriedad comercial y la privacidad de tu negocio, el sistema divide por completo la experiencia entre tus **clientes** y vos como **creador**:
-
-### 1. Vista de Clientes (`index.html`)
+## 1. Vista de Clientes (`index.html`)
 - **100% limpia y orientada a la venta:** Los clientes **no ven ningún botón de administración**, ni formularios de edición, ni accesos que rompan la imagen profesional.
 - **Enfoque en Pruebas y Activaciones:**
   - Cada software cuenta con botones directos: **"Descargar Prueba"** (o *"Probar Gratis"*) y **"Activar Licencia"**.
@@ -24,17 +19,9 @@ Para mantener la seriedad comercial y la privacidad de tu negocio, el sistema di
       * 📋 **Copiar Mensaje Completo al Portapapeles.**
     - Además, **registra la solicitud instantáneamente en la bandeja del creador** para que nunca se pierda un cliente.
 
-### 2. Consola del Creador (`admin.html` o Acceso Secreto en `index.html`)
-El creador tiene dos formas cómodas y secretas de acceder al panel:
-
 1. **Vía URL directa (Recomendada):**  
    Guardá en tus marcadores privados:  
-   `https://cruz-star.github.io/novatechlabs/admin.html`
-2. **Vía atajos secretos en el sitio de clientes (`index.html`):**  
-   - **4 clics seguidos en el logotipo** de *novatechlabs* (arriba a la izquierda).
-   - **Atajo de teclado:** Presionar `Ctrl + Shift + A` (o `Alt + A`) en cualquier momento.
-   - **Parámetro secreto en la URL:** Entrar a `index.html?admin`.
-
+   `https://novatechlabs-sort.github.io/novatechlabs/admin.html`
 #### 🔔 Sistema de Alertas de Pedidos y Solicitudes Recibidas:
 - **Alerta Visual Inmediata:** Si un cliente solicita un instalador o activación, aparece un banner animado de alta visibilidad:  
   *«🔔 ¡NUEVA SOLICITUD DE CLIENTE REGISTRADA! Tenés X solicitudes pendientes de atención.»*
@@ -45,13 +32,6 @@ El creador tiene dos formas cómodas y secretas de acceder al panel:
   - Botón directo para **responder por Correo**.
   - Interruptor para cambiar estado entre `🟡 Pendiente` y `🟢 Atendido`.
   - Exportación de solicitudes a `.JSON`.
-
-#### Control Total del Catálogo:
-- **Protección con PIN:** PIN inicial por defecto: **`1234`**.
-- **Cambiar mi PIN:** Modificá tu código PIN en cualquier momento desde el botón *"Cambiar PIN"*.
-- **Agregar / Editar / Borrar proyectos:** Control absoluto sobre software, enlaces de descarga y características.
-- **Exportar e Importar JSON:** Respaldo completo del catálogo.
-
 ---
 
 ## 🌟 Proyecto Insignia: StockFacil Business (v3.0)
@@ -67,10 +47,8 @@ El creador tiene dos formas cómodas y secretas de acceder al panel:
 
 ---
 
-## 📌 Publicación en GitHub Pages
-1. Ir a **Settings** en el repositorio `cruz-star/novatechlabs`.
+### 📌 Publicación en GitHub Pages
+1. Ir a **Settings** en el repositorio `novatechlabs-soft/novatechlabs`.
 2. En la sección **Pages**, seleccionar **Deploy from a branch** (`main` / `root`).
 3. El sitio público para tus clientes estará disponible en:  
-   `https://cruz-star.github.io/novatechlabs/`
-4. Tu consola privada de administración estará en:  
-   `https://cruz-star.github.io/novatechlabs/admin.html`
+   `https://novatechalabs-sort.github.io/novatechlabs/`
